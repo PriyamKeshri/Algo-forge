@@ -1,7 +1,6 @@
 <div align="center">
 
-<h1>⚒️ AlgoForge</h1>
-<p><b>Interactive Algorithm Laboratory</b></p>
+<img src="docs/banner.svg" alt="AlgoForge — Interactive Algorithm Laboratory" width="100%" />
 
 <p>Step through sorting, searching, graph, tree, and data-structure algorithms one operation at a time — with synced pseudocode, real source, live stats, timeline scrubbing, and an AI tutor that explains exactly what's on screen.</p>
 
